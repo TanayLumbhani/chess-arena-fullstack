@@ -1,107 +1,203 @@
-# Chess Arena — Full-Stack React Chess
+# ♟️ Chess Arena — Full-Stack Online Chess Platform
 
-A modern online-chess style application built with:
+\<p align="center">   \<strong>Your move. Your strategy. Your arena.\</strong> \</p>
 
-- React JS (Create React App, **no Vite**)
-- Node.js + Express
-- Socket.IO for real-time games
-- MongoDB + Mongoose
-- chess.js for legal move validation
-- JWT authentication
-- Responsive dark UI inspired by modern chess platforms
+\<p align="center">   A modern, responsive chess application built with React, Node.js, Express, MongoDB and Socket.IO. \</p>
 
-## Features
+\<p align="center">   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge\&logo=socketdotio\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \</p>
 
-- Play vs a local opponent
-- Real-time multiplayer room support
-- Legal chess move validation
-- Check, checkmate, stalemate and draw detection
-- Move history
-- Clocks
-- Resign / draw offer controls
-- Register / login
-- MongoDB persistence for users and saved games
-- Modern dashboard, lobby and board UI
+---
 
-## Requirements
+## 📖 About the Project
 
-Install these first:
+Chess Arena is a full-stack chess application designed to provide an engaging online chess experience. Players can choose their preferred game style and time control, access their game history, and participate in multiplayer matches.
 
-1. Node.js LTS
-2. MongoDB Community Server OR a MongoDB Atlas account
+The application combines a React frontend with a Node.js and Express backend, MongoDB persistence, and Socket.IO for real-time communication.
 
-Check Node:
+## 📸 Application Screenshots
 
-```powershell
+### Home Page
+
+
+
+### Play — Choose Game Style and Time
+
+
+
+### Game History
+
+
+
+### Login and Registration
+
+
+
+### Waiting Room
+
+
+
+### Game Over
+
+
+
+---
+
+## ✨ Features
+
+- ♟️ Chess gameplay with legal move validation
+- 🌐 Multiplayer room support using Socket.IO
+- 🎮 Game style and time control selection
+- ⏱️ Chess clocks
+- 📜 Move history
+- 🏆 Checkmate, stalemate and draw detection
+- 👤 User registration and login
+- 💾 MongoDB persistence for users and saved games
+- 📊 Game history
+- 🔄 Resign and draw offer controls
+- 📱 Responsive interface with a modern dark theme
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose                             |
+| ---------- | ----------------------------------- |
+| React.js   | Frontend user interface             |
+| Node.js    | Backend runtime                     |
+| Express.js | REST API and server                 |
+| Socket.IO  | Real-time multiplayer communication |
+| MongoDB    | Database                            |
+| Mongoose   | Database modelling                  |
+| chess.js   | Chess rules and move validation     |
+| JWT        | Authentication                      |
+| CSS        | Responsive styling                  |
+
+## 🏗️ Application Architecture
+
+```text
+                 CHESS ARENA
+                      |
+          +-----------+-----------+
+          |                       |
+     React Client             Express Server
+          |                       |
+     User Interface          REST API
+          |                       |
+          +------ Socket.IO ------+
+                                  |
+                         +--------+--------+
+                         |                 |
+                      MongoDB         Authentication
+                         |
+                   Users & Games
+```
+
+## ⚙️ Getting Started
+
+Follow these instructions to run Chess Arena locally.
+
+### Prerequisites
+
+Install the following:
+
+- Node.js LTS
+- npm
+- MongoDB Community Server or MongoDB Atlas account
+- Git
+
+Check your Node.js and npm versions:
+
+```bash
 node --version
 npm --version
 ```
 
-## 1. Configure the server
+### 1. Clone the Repository
 
-Copy:
+```bash
+git clone https://github.com/TanayLumbhani/chess-arena-fullstack.git
+```
 
-`server/.env.example`
+Navigate into the project:
 
-to:
+```bash
+cd chess-arena-fullstack
+```
 
-`server/.env`
+### 2. Configure Environment Variables
 
-Example:
+Create a `.env` file inside the `server` directory.
+
+Use the following configuration:
 
 ```env
 PORT=5000
-MONGODB_URI=mongodb://127.0.0.1:27017/chess_arena
-JWT_SECRET=change_this_to_a_long_random_secret
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_long_random_secret
 CLIENT_URL=http://localhost:3000
 ```
 
-For Atlas, replace MONGODB_URI with your Atlas connection string.
+For MongoDB Atlas, replace the database URI with your Atlas connection string.
 
-## 2. Install
+**Important:** Never upload your actual `.env` file or database credentials to GitHub.
 
-From the project root:
+### 3. Install Dependencies
 
-```powershell
+From the project root, run:
+
+```bash
 npm run install-all
 ```
 
-## 3. Start development
+### 4. Start the Application
 
-```powershell
+Run:
+
+```bash
 npm run dev
 ```
 
-Open:
+Open the application:
 
-http://localhost:3000
+**Frontend:** [http://localhost:3000](http://localhost:3000)
 
-The API runs at:
+**Backend:** [http://localhost:5000](http://localhost:5000)
 
-http://localhost:5000
+## 🌐 Multiplayer Gameplay
 
-## Multiplayer
+To test multiplayer functionality:
 
-1. Open the site in two browser windows.
-2. Register/login with two accounts.
-3. Go to Play Online.
-4. Create a room in one window.
-5. Join the room from the second window using the room code.
-6. Moves synchronize through Socket.IO.
+1. Open Chess Arena in two separate browser windows.
+2. Register or log in with two accounts.
+3. Navigate to the online play section.
+4. Create a multiplayer room in one window.
+5. Join the room from the second window using its room code.
+6. Play and test real-time move synchronization.
 
-## MongoDB
+## 🗄️ Database
 
-If MongoDB is installed locally, make sure the MongoDB service is running.
+Chess Arena uses MongoDB with Mongoose for data modelling and persistence.
 
-For Atlas, allow your development IP in Network Access and use the generated connection string.
+The application stores user information and saved game data in the database.
 
-## Production
+For local development, ensure MongoDB is running. For Atlas, configure your connection string and allow your development IP in Network Access.
 
-Build the React client:
+## 🚀 Future Improvements
 
-```powershell
-cd client
-npm run build
-```
+- Enhanced player profiles and statistics
+- Player rankings and leaderboards
+- Improved matchmaking
+- Additional chess themes and board customization
+- Tournament and competitive game modes
 
-Then serve the build from a production server or hosting provider. The Node server can be deployed separately.
+## 👨‍💻 Author
+
+**Tanay Lumbhani**
+
+GitHub: [@TanayLumbhani](https://github.com/TanayLumbhani)
+
+Project Repository: [Chess Arena — Full Stack](https://github.com/TanayLumbhani/chess-arena-fullstack)
+
+---
+
+\<p align="center">
+&#x20; \<strong>♟️ Chess Arena — Your move. Your strategy. Your arena.\</strong>
+\</p>
