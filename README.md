@@ -16,29 +16,23 @@ The application combines a React frontend with a Node.js and Express backend, Mo
 
 ## 📸 Application Screenshots
 
-### Home Page
+### 🏠 Home Page
+![Chess Arena Home Page](screenshots/home.png)
 
+### 🎮 Play — Choose Game Style and Time
+![Play Page](screenshots/play.png)
 
+### 📜 Game History
+![Game History](screenshots/game-history.png)
 
-### Play — Choose Game Style and Time
+### 🔐 Login and Registration
+![Authentication](screenshots/authentication.png)
 
+### ⏳ Waiting Room
+![Waiting Room](screenshots/waiting-room.png)
 
-
-### Game History
-
-
-
-### Login and Registration
-
-
-
-### Waiting Room
-
-
-
-### Game Over
-
-
+### 🏆 Game Over
+![Game Over](screenshots/game-over.png)
 
 ---
 
