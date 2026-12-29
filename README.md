@@ -1,10 +1,12 @@
 # ♟️ Chess Arena — Full-Stack Online Chess Platform
 
-\<p align="center">   \<strong>Your move. Your strategy. Your arena.\</strong> \</p>
+\<p align="center">
+&#x20; \<strong>Your move. Your strategy. Your arena.\</strong>
+\</p>
 
 \<p align="center">   A modern, responsive chess application built with React, Node.js, Express, MongoDB and Socket.IO. \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge\&logo=socketdotio\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js" />   \<img src="[https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express\&logoColor=white)" alt="Express" />   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" alt="MongoDB" />   \<img src="[https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge\&logo=socketdotio\&logoColor=white)" alt="Socket.IO" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" /> \</p>
 
 ---
 
@@ -17,22 +19,28 @@ The application combines a React frontend with a Node.js and Express backend, Mo
 ## 📸 Application Screenshots
 
 ### 🏠 Home Page
+
 ![Chess Arena Home Page](screenshots/home.png)
 
 ### 🎮 Play — Choose Game Style and Time
-![Play Page](screenshots/play.png)
+
+![Chess Arena Play Page](screenshots/play.png)
 
 ### 📜 Game History
-![Game History](screenshots/game-history.png)
+
+![Chess Arena Game History](screenshots/game-history.png)
 
 ### 🔐 Login and Registration
-![Authentication](screenshots/authentication.png)
+
+![Chess Arena Authentication](screenshots/authentication.png)
 
 ### ⏳ Waiting Room
-![Waiting Room](screenshots/waiting-room.png)
+
+![Chess Arena Waiting Room](screenshots/waiting-room.png)
 
 ### 🏆 Game Over
-![Game Over](screenshots/game-over.png)
+
+![Chess Arena Game Over](screenshots/game-over.png)
 
 ---
 
@@ -79,9 +87,9 @@ The application combines a React frontend with a Node.js and Express backend, Mo
                                   |
                          +--------+--------+
                          |                 |
-                      MongoDB         Authentication
+                      MongoDB        Authentication
                          |
-                   Users & Games
+                    Users & Games
 ```
 
 ## ⚙️ Getting Started
@@ -108,11 +116,6 @@ npm --version
 
 ```bash
 git clone https://github.com/TanayLumbhani/chess-arena-fullstack.git
-```
-
-Navigate into the project:
-
-```bash
 cd chess-arena-fullstack
 ```
 
@@ -151,9 +154,8 @@ npm run dev
 
 Open the application:
 
-**Frontend:** [http://localhost:3000](http://localhost:3000)
-
-**Backend:** [http://localhost:5000](http://localhost:5000)
+- **Frontend:** [http://localhost:3000](http://localhost:3000)
+- **Backend:** [http://localhost:5000](http://localhost:5000)
 
 ## 🌐 Multiplayer Gameplay
 
@@ -186,9 +188,8 @@ For local development, ensure MongoDB is running. For Atlas, configure your conn
 
 **Tanay Lumbhani**
 
-GitHub: [@TanayLumbhani](https://github.com/TanayLumbhani)
-
-Project Repository: [Chess Arena — Full Stack](https://github.com/TanayLumbhani/chess-arena-fullstack)
+- GitHub: [@TanayLumbhani](https://github.com/TanayLumbhani)
+- Repository: [Chess Arena — Full Stack](https://github.com/TanayLumbhani/chess-arena-fullstack)
 
 ---
 
